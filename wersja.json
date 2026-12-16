@@ -1,8 +1,8 @@
 {
- "wersja": "1.10.4",
+ "wersja": "1.10.5",
  "data": "2026-12-16",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "1.10.4: program dla Windows w Dropbox jako ZIP (pobieranie bez logowania)"
+ "opis": "1.10.5: publiczne linki Dropbox bez logowania, cotygodniowe sprawdzanie nowych cenników (zgłoszenia)"
 }
