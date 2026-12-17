@@ -1,6 +1,6 @@
 {
- "wersja": "2026-12-15",
- "opis": "Stawki netto (bez VAT) dla gospodarstw domowych G11, G12, G12W. Ceny energii zawierają akcyzę 5 zł/MWh. Godziny stref w czasie zimowym (liczniki nie przechodzą na czas letni).",
+ "wersja": "2026-12-17",
+ "opis": "Stawki netto (bez VAT) dla gospodarstw domowych G11, G12, G12W. Ceny energii zawierają akcyzę 5 zł/MWh. Godziny stref w czasie zimowym (liczniki nie przechodzą na czas letni). Stawki historyczne Energa od 1.07.2024 (ceny energii w 2024–2025 z ceną maksymalną 500 zł/MWh).",
  "vat": 23,
  "regiony": [
   {
@@ -658,6 +658,123 @@
  "regionyUwaga": "Granice obszarów operatorów nie pokrywają się z granicami województw. Pewną informację znajdziesz na fakturze (nazwa dystrybutora) albo na stronie operatora.",
  "krajowe": [
   {
+   "od": "2024-07-01",
+   "do": "2024-12-31",
+   "jakosciowa": 0.0314,
+   "oze": 0.0,
+   "kogeneracyjna": 0.00618,
+   "mocowa": [
+    {
+     "doKwh": 500,
+     "zl": 0
+    },
+    {
+     "doKwh": 1200,
+     "zl": 0
+    },
+    {
+     "doKwh": 2800,
+     "zl": 0
+    },
+    {
+     "doKwh": 0,
+     "zl": 0
+    }
+   ],
+   "przejsciowa": [
+    {
+     "doKwh": 500,
+     "zl": 0.02
+    },
+    {
+     "doKwh": 1200,
+     "zl": 0.1
+    },
+    {
+     "doKwh": 0,
+     "zl": 0.33
+    }
+   ]
+  },
+  {
+   "od": "2025-01-01",
+   "do": "2025-06-30",
+   "jakosciowa": 0.0321,
+   "oze": 0.0035,
+   "kogeneracyjna": 0.003,
+   "mocowa": [
+    {
+     "doKwh": 500,
+     "zl": 0
+    },
+    {
+     "doKwh": 1200,
+     "zl": 0
+    },
+    {
+     "doKwh": 2800,
+     "zl": 0
+    },
+    {
+     "doKwh": 0,
+     "zl": 0
+    }
+   ],
+   "przejsciowa": [
+    {
+     "doKwh": 500,
+     "zl": 0.02
+    },
+    {
+     "doKwh": 1200,
+     "zl": 0.1
+    },
+    {
+     "doKwh": 0,
+     "zl": 0.33
+    }
+   ]
+  },
+  {
+   "od": "2025-07-01",
+   "do": "2025-12-31",
+   "jakosciowa": 0.0321,
+   "oze": 0.0035,
+   "kogeneracyjna": 0.003,
+   "mocowa": [
+    {
+     "doKwh": 500,
+     "zl": 2.86
+    },
+    {
+     "doKwh": 1200,
+     "zl": 6.86
+    },
+    {
+     "doKwh": 2800,
+     "zl": 11.44
+    },
+    {
+     "doKwh": 0,
+     "zl": 16.01
+    }
+   ],
+   "przejsciowa": [
+    {
+     "doKwh": 500,
+     "zl": 0.02
+    },
+    {
+     "doKwh": 1200,
+     "zl": 0.1
+    },
+    {
+     "doKwh": 0,
+     "zl": 0.33
+    }
+   ]
+  },
+  {
    "od": "2026-01-01",
    "do": "2026-01-31",
    "jakosciowa": 0.0331,
@@ -718,7 +835,10 @@
     "https://www.energa.pl/dam/jcr:3bbfdd70-d001-4439-8250-cb47f6a8c614/2026_02_01_informacja_o_stawkach_brutto_taryfa_eop_2026.pdf",
     "Wyciąg z Taryfy Energa-Operator 2026 (strefy czasowe)",
     "Faktury użytkownika (G11, G12, G12W) – zgodne co do grosza",
-    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)"
+    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
+    "Energa Obrót: Szczególne zasady rozliczeń energii elektrycznej od 1.07.2024 do 30.09.2025 oraz od 1.10 do 31.12.2025 (cena maksymalna 500 zł/MWh; strefa nocna wg taryfy)",
+    "Wyciąg z taryfy Energa-Operator na 2025 r. (energa.pl, decyzja URE DRE.WPR.4211.12.8.2024.JSz); zmiana od 1.07.2025 dotyczy nowych grup (G11f), stawki G11/G12/G12w bez zmian",
+    "Taryfa Energa-Operator na 2024 r. (decyzja URE z 14.12.2023) – stawki od 1.07.2024 (wcześniej obowiązywały ceny zamrożone z limitami zużycia, nieujęte w cenniku)"
    ],
    "strefy": {
     "G12": [
@@ -763,6 +883,64 @@
    },
    "dystrybucja": [
     {
+     "od": "2024-07-01",
+     "do": "2024-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.3469
+       ],
+       "stala1f": 7.68,
+       "stala3f": 11.54
+      },
+      "G12": {
+       "zmienna": [
+        0.3827,
+        0.0827
+       ],
+       "stala1f": 14.07,
+       "stala3f": 19.77
+      },
+      "G12W": {
+       "zmienna": [
+        0.4011,
+        0.0845
+       ],
+       "stala1f": 14.07,
+       "stala3f": 19.77
+      }
+     }
+    },
+    {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.3437
+       ],
+       "stala1f": 7.68,
+       "stala3f": 11.54
+      },
+      "G12": {
+       "zmienna": [
+        0.3791,
+        0.0816
+       ],
+       "stala1f": 14.07,
+       "stala3f": 19.77
+      },
+      "G12W": {
+       "zmienna": [
+        0.396,
+        0.0838
+       ],
+       "stala1f": 14.07,
+       "stala3f": 19.77
+      }
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-12-31",
      "grupy": {
@@ -794,6 +972,16 @@
    ],
    "abonamentOsd": [
     {
+     "od": "2024-07-01",
+     "do": "2025-12-31",
+     "stawki": {
+      "1": 4.56,
+      "2": 2.28,
+      "zdalny1": 0.74,
+      "zdalny2": 0.7
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-09-30",
      "stawki": {
@@ -805,6 +993,42 @@
     }
    ],
    "sprzedaz": [
+    {
+     "od": "2024-07-01",
+     "do": "2025-09-30",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.5
+      ],
+      "G12": [
+       0.5,
+       0.4721
+      ],
+      "G12W": [
+       0.5,
+       0.4957
+      ]
+     }
+    },
+    {
+     "od": "2025-10-01",
+     "do": "2025-12-31",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.5
+      ],
+      "G12": [
+       0.5,
+       0.434
+      ],
+      "G12W": [
+       0.5,
+       0.4556
+      ]
+     }
+    },
     {
      "od": "2026-01-01",
      "do": "2026-12-31",
@@ -1423,6 +1647,22 @@
    "nazwa": "Opłata OZE",
    "rodzaj": "zmienna",
    "od": "2016-07-01",
+   "podstawa": "ustawa o odnawialnych źródłach energii, art. 95",
+   "do": "2017-12-31"
+  },
+  {
+   "id": "Oze",
+   "nazwa": "Opłata OZE",
+   "rodzaj": "zmienna",
+   "od": "2021-01-01",
+   "podstawa": "ustawa o odnawialnych źródłach energii, art. 95",
+   "do": "2022-12-31"
+  },
+  {
+   "id": "Oze",
+   "nazwa": "Opłata OZE",
+   "rodzaj": "zmienna",
+   "od": "2025-01-01",
    "podstawa": "ustawa o odnawialnych źródłach energii, art. 95"
   },
   {
@@ -1464,7 +1704,15 @@
    "nazwa": "Opłata mocowa",
    "rodzaj": "stala",
    "od": "2021-01-01",
-   "podstawa": "ustawa o rynku mocy, art. 89"
+   "podstawa": "ustawa o rynku mocy, art. 89",
+   "do": "2024-06-30"
+  },
+  {
+   "id": "Mocowa",
+   "nazwa": "Opłata mocowa",
+   "rodzaj": "stala",
+   "od": "2025-07-01",
+   "podstawa": "ustawa o rynku mocy, art. 89 (od 1.07.2024 do 30.06.2025 dla gospodarstw domowych 0 zł)"
   },
   {
    "id": "Handlowa",
