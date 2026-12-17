@@ -1,11 +1,11 @@
 {
- "wersja": "1.12.1",
+ "wersja": "1.12.2",
  "data": "2026-12-17",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "1.12.1: porównanie wariantów tylko według stawek z okresu rachunku (dzień po dniu); warianty bez cennika z tego okresu pomijane",
- "exeSha256": "050462553a5720573eb1d574e174595f58b3f0a458710f615281fac97b47f05c",
+ "opis": "1.12.2: podpowiedź przy kalendarzu rachunków",
+ "exeSha256": "c1bf9152dab2c86ab7d2d0902b884d91bcdf86fc5fbedcec97c21afe97fe1811",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "737de289012e7417f2eb2e1fb4583b9fdce9287664b38d168ac2cc2bd6ecf530"
+ "apkZipSha256": "d3abda18123132d02f914a35537e60e150c92bc647d3cf9e56bfeb0f9fb29c20"
 }
