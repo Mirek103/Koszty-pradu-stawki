@@ -1,11 +1,11 @@
 {
- "wersja": "1.11.2",
+ "wersja": "1.12.0",
  "data": "2026-12-17",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "1.11.2: Przywróć stawki po uzupełnieniu; stawki zastępcze tylko z rachunku z tego samego okresu/roku",
- "exeSha256": "2926ec77052404d5d447331af9f68d77e64bac635cd227a43b09a1e481c049e7",
+ "opis": "1.12.0: stawki historyczne Energa i opłaty krajowe od 1.07.2024; opłata przejściowa z cennika; progi mocowej/przejściowej po numerze progu",
+ "exeSha256": "61a38ceccee56534a47edefaa2ada38dabccf00a1408a3e267a2c2c6a5374a38",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "0392cd5e270efef481878e4b68068a0e6eb98df4598f3039df31c4087f5d7ca9"
+ "apkZipSha256": "d33a29d2f4ce3c4170cce7e7aafa183b2936deabfcd7caed5b4ea9f923d279bb"
 }
