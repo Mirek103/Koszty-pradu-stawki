@@ -1,11 +1,11 @@
 {
- "wersja": "1.12.5",
+ "wersja": "1.12.6",
  "data": "2026-12-18",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "1.12.5: lewa kolumna na szerokość treści z zapasem; szersza prawa kolumna (historia, kalendarz)",
- "exeSha256": "32f221cfe4bb5dc62010a728d03c43263c53e2b2571afa9f95b6654327313cc7",
+ "opis": "1.12.6: prawa kolumna – wyższa historia rachunków, kalendarz dopasowany, komunikaty niskie na dole",
+ "exeSha256": "8d79e63678332e43d0121079958eb8c44940248ebb2932aff98cb0fac0d0d1b8",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "5f93947b1d8c2198065965219aaef0c810b74c65e8c1c115f39516511afbbbdd"
+ "apkZipSha256": "c90443d6d3e20d255fc0e73fdd2cc603099f74c74d0745723ad94c4ae35a895f"
 }
