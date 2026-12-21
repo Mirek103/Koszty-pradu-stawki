@@ -1,11 +1,11 @@
 {
- "wersja": "2.4.3",
+ "wersja": "2.4.4",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.4.3: wyraźna ramka otwartego rachunku w historii i kalendarzu; oznaczenie części faktury nie przechodzi na inne rachunki",
- "exeSha256": "ca7c7a6a5ce78bc57b622fb7da002051fe7ba8619cc88b1d60ff2714909da96f",
+ "opis": "2.4.4: kropka przy wczytanym rachunku w historii, wczytany rachunek na środku listy",
+ "exeSha256": "49d95fc181c07172336092c380450e00e38a768ce08c8e690b1c4af62cc17663",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "714863e0a871f2760aca0110dba477805cff4da374d9707b516966fcc0f4faec"
+ "apkZipSha256": "ed8b35ae1f3bff20b9c1c1197714ea2af9fad036321ecbcc76ae04c47af1ba68"
 }
