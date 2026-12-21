@@ -1,11 +1,11 @@
 {
- "wersja": "2.3.2",
+ "wersja": "2.3.3",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.3.2: magazyn – zużycie w miesiącu = kWh / dni okresu × dni w miesiącu, w pełnych kWh",
- "exeSha256": "11684a65de98bed35800bea62a7fabed5a9bc0bfb8838cd014304ce433b93b0d",
+ "opis": "2.3.3: profil zapamiętuje swoje liczniki (także z ręcznie przeniesionych rachunków) i importuje je automatycznie; lewa kolumna bez pustego miejsca i suwaka",
+ "exeSha256": "736f3df35d30b238be6c73cafb5c4c0897aa9ab09564c4dbff6664231be01a8b",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "9a45fd29bd8fa035d4b9c6bf633b85c2181517124c4de50ca0b397e96611b62d"
+ "apkZipSha256": "9b70094f5c75b8824d7ddffa7485d40eff8e33921fb2563c5bd9632065b25423"
 }
