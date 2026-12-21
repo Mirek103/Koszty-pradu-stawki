@@ -1,11 +1,11 @@
 {
- "wersja": "2.4.1",
+ "wersja": "2.4.2",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.4.1: bladoczerwona ramka dla części faktury, każdy rachunek w kalendarzu swoim kolorem",
- "exeSha256": "14ae80a666953be835475cc339abcacd430c01b4abd4af7753b12943786ce549",
+ "opis": "2.4.2: wiersz w historii rachunków w kolorze rachunku z kalendarza",
+ "exeSha256": "0e6c64d49c949716c801c86335c7ba17d64c21f87c528601de0906efdb4b2ea7",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "83f9dc7e509080bf28877b52eaa2e24aa4f2855cfdff43e5da1c1173c2bc2643"
+ "apkZipSha256": "52fece60cf116832c2529faec1015770bf896a12c5c3c3e714b38f466c80725d"
 }
