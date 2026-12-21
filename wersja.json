@@ -1,11 +1,11 @@
 {
- "wersja": "2.2",
+ "wersja": "2.2.1",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.2: Liczba miesięcy / Liczba dni; wartości na 1 miesiąc z rzeczywistej długości okresu",
- "exeSha256": "60ae1d8ff6241d5e67d9d2655ca6e032b1d3d64f477530c03afc7f49f4e2b9c3",
+ "opis": "2.2.1: auto tryb dni przy niepełnych miesiącach, miesiące w górę jak na fakturze, lewa kolumna bez suwaka",
+ "exeSha256": "36892240d26b350bdc3c7de5f7bf404c6d495907b5f190fde20d01d6b3924783",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "24e9120e547b58edd998bd5557fce3fd3c1bdca84dc8427c60631b0eed5d63df"
+ "apkZipSha256": "8b29e6236930ed5ec34e2b183a00eac5e986ffa33454c3a185124efb898261df"
 }
