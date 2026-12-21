@@ -1,11 +1,11 @@
 {
- "wersja": "2.5.0",
+ "wersja": "2.5.1",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.5.0: zielone pola Operator i Sprzedawca (wymagane do stawek z cennika), wypełniane przy imporcie faktury",
- "exeSha256": "e40282581254e5adf74329839c00ee581c83d7fbd6c36a1ac966d510881c2dd5",
+ "opis": "2.5.1: legenda – stawki z cenników operatora i sprzedawcy",
+ "exeSha256": "79637578276294bf11a057bbdf7436bf37544ab33496830a6f19db347608b37c",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "dc3208a2997eb52d8760397947afce479f85e37fbd61ec13d2d94229e3d9c568"
+ "apkZipSha256": "31dca697e5cf8f13a2d67e74fa4b24f237e299f1e08f1ebbac9c168eb2541cec"
 }
