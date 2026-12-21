@@ -1,11 +1,11 @@
 {
- "wersja": "2.0",
+ "wersja": "2.1",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.0: skrót na pulpicie wskazujący najnowszą wersję",
- "exeSha256": "615c0a10afa1209f52012c4b1e9c8803d898eca9c9ce78357706a9659e6803d7",
+ "opis": "2.1: wymiana licznika przy imporcie, Profil [nr], przenoszenie rachunków, odczytana grupa taryfowa, tło lewej kolumny",
+ "exeSha256": "22d970c9d098c42e174761463965d005d6847567b30614044f4d280d8f69f5ec",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "c29202392b0dbaaafb643c0bafbd4d7de62a334b78503f697d42031f28290994"
+ "apkZipSha256": "3dcce6cec35708bfc35de10671d5a49f14de8751ece8c5e8d67bbf84b202ba9f"
 }
