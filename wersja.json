@@ -1,11 +1,11 @@
 {
- "wersja": "2.1.1",
+ "wersja": "2.1.2",
  "data": "2026-12-21",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.1.1: opisy opcji importu kopii bazy",
- "exeSha256": "71272a589775ac6127074491e9bc7fca1dd19a4a9878fb039aa27f9021fc64d4",
+ "opis": "2.1.2: odczytana grupa taryfowa – G11 rozpoznawana po opłatach bez stref, także dla starszych rachunków",
+ "exeSha256": "81da0af40a5b00ae0dbb827265fcd5b360c4f676ecb187ecd8077fa08137b895",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "d413b369deb598d04f69a46b79c1a991976e16008ecd8d9beaaec3c7152a47cc"
+ "apkZipSha256": "600347c3150e1c8dbd51cdc2a7cd01acb16343ec5d5cc968cc5b07a172bd5d38"
 }
