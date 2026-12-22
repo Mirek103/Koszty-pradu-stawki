@@ -1,11 +1,11 @@
 {
- "wersja": "2.6.6",
+ "wersja": "2.6.7",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.6.6: sprzedawca uzupełniany w zapisanych rachunkach (z wystawcy faktury)",
- "exeSha256": "b1c013386d497a6b2830d71a309754825cdac85dcc866563779aadfbf790803a",
+ "opis": "2.6.7: „Uzupełnij stawki” obok pól Operator i Sprzedawca",
+ "exeSha256": "238b9408f1c274218873d24b6c0e77e6ccdfe64fa3017ad0d00e46b8f8be5fde",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "a5f6dc9c077a4a6fdbae26bde1ef1762371e4132324b46866f931afedf4ab4cc"
+ "apkZipSha256": "d99ae90f15934ebfaf2ca90b2cd84d0848495f9adca3c891e0c28a2f71900c1d"
 }
