@@ -1,11 +1,11 @@
 {
- "wersja": "2.7.4",
+ "wersja": "2.7.5",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.7.4: opis źródła zawsze w całości – po prawej, a w węższym oknie w osobnym wierszu pod przyciskami",
- "exeSha256": "e65df204adbf35007155dde89848f50b7d4bf58584346f38143f1609a834a54f",
+ "opis": "2.7.5: „Uzupełnij stawki” wielkości pola stawki nad kolumną stawek; sprzedawca i grupa taryfowa do prawego marginesu kolumny",
+ "exeSha256": "f5b5e650410a1fbaeb1d6ec4ca9e9135e5aa6fbdb8c6ab68332d1295a1d328f1",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "552962766f3b8c7809aef9037301e7df629a48d52173af0d71ebcf7e9647151e"
+ "apkZipSha256": "eb49a990d243d29306cd8618e593f01d3d6969e7522e3e2ff39b69d63b9cdee5"
 }
