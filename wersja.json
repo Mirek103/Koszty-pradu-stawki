@@ -1,11 +1,11 @@
 {
- "wersja": "2.6.1",
+ "wersja": "2.6.2",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.6.1: legenda – każdy akapit w jednym wierszu; czerwone pole: wyśrodkowane „nie występuje”",
- "exeSha256": "55ab7d7c2f1f2adf52bef4dd1e2fed4cde642b3bc9cfba64445c33b2f635bd5c",
+ "opis": "2.6.2: środkowa kolumna bez podskakiwania – przeliczenie bez rysowania stanów pośrednich, stałe odstępy sekcji",
+ "exeSha256": "35b801619e13bc1d7d7cedbd7dca2006564633b47a225705103395a86f20151b",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "d82b428ad8885a3dfd633ff191fc12c54a78c346e23d4e6a4e100b0e5c91943f"
+ "apkZipSha256": "e570e22ec921f238cc7046067c92aff842d8cfc46bdc59c64abaaadd79b3b0ec"
 }
