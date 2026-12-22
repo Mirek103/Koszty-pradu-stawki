@@ -1,11 +1,11 @@
 {
- "wersja": "2.6.3",
+ "wersja": "2.6.4",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.6.3: magazyn – napis „Taniej jest z magazynem / bez magazynu” w kolorze różnicy, wiersz na jednym poziomie",
- "exeSha256": "21c469468588a9a5978f46ae81422327aa9353b5ef92d4f09f2f1769386adf7b",
+ "opis": "2.6.4: części faktury – opłaty stałe w pełnych sztukach (np. 2 MC → 1 + 1), kWh części według opłat od zużycia",
+ "exeSha256": "66f19232b70282d3f6ea0b335ae5ab8c44b4a481c3f4eca41e7d19bdde150b4f",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "1868d5a6ac69703cb5c7515c16b1e07232a1d04f9313fcf2951786ac0a2018a3"
+ "apkZipSha256": "61c6175eb79cba29f80853688d3eb1adee9ef6cbd4e700617a69a3fddb3cc4fc"
 }
