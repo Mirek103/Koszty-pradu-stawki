@@ -1,11 +1,11 @@
 {
- "wersja": "2.6.8",
+ "wersja": "2.7.0",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.6.8: większe i wyraźniejsze pola okresu rachunku",
- "exeSha256": "20355a6d9e7f26e1b9ca37dc76f3b2d3ab33dd514d0fe1c551c7606c98cce6a7",
+ "opis": "2.7.0: osobna liczba miesięcy opłat stałych (podzielone pole), części faktury – miesiące po równo",
+ "exeSha256": "0c60e3074d6dea65b06d8bdc8313fc3f95321b4dc77c7a5240ff0c8c6ea6b734",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "049c3a96230ddd6809054e12cc101d09d3ed77342a3696d31720facd2b513832"
+ "apkZipSha256": "ccd66eb25a3e55b40090d0069cad19a18676491d2219391c0587873e3b1ba8f6"
 }
