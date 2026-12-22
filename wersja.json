@@ -1,11 +1,11 @@
 {
- "wersja": "2.6.0",
+ "wersja": "2.6.1",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.6.0: logo z piorunem (wektorowe), ostra ikona programu, nowy tekst legendy, baza programu w pliku .kpbaza",
- "exeSha256": "2fa17dc8b325c7919f4836879f3d3cfb423aa6ff6194460e8d233fb52f569b0a",
+ "opis": "2.6.1: legenda – każdy akapit w jednym wierszu; czerwone pole: wyśrodkowane „nie występuje”",
+ "exeSha256": "55ab7d7c2f1f2adf52bef4dd1e2fed4cde642b3bc9cfba64445c33b2f635bd5c",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "d01a2e51bda4eddf604617782d05c23324c259a6da71ff12a2c0a768dbd8c5a9"
+ "apkZipSha256": "d82b428ad8885a3dfd633ff191fc12c54a78c346e23d4e6a4e100b0e5c91943f"
 }
