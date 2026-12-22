@@ -1,11 +1,11 @@
 {
- "wersja": "2.6.5",
+ "wersja": "2.6.6",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.6.5: części faktury – zawsze pełne sztuki opłat stałych; miejsce ramki części zarezerwowane (kolumna się nie przesuwa)",
- "exeSha256": "5126c442b8f5f5ef0f8dde3d333d8b9db6fc99432fdd55b2651cce5a7fb16a84",
+ "opis": "2.6.6: sprzedawca uzupełniany w zapisanych rachunkach (z wystawcy faktury)",
+ "exeSha256": "b1c013386d497a6b2830d71a309754825cdac85dcc866563779aadfbf790803a",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "35a47868e37328c3a2ed94fe56032f7d6319f2e252497c7e37550d070c437245"
+ "apkZipSha256": "a5f6dc9c077a4a6fdbae26bde1ef1762371e4132324b46866f931afedf4ab4cc"
 }
