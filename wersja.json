@@ -1,11 +1,11 @@
 {
- "wersja": "2.7.2",
+ "wersja": "2.7.3",
  "data": "2026-12-22",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "2.7.2: przycisk „Porównaj warianty różnych sprzedawców”, zwężany opis źródła; poprawka kompilacji Androida (usuwanie części faktury)",
- "exeSha256": "919a98b18c750cd9c3dab700a5c220c7edc5d89dfa53ac52ce8260754128e4d4",
+ "opis": "2.7.3: grupa taryfowa jako zielona lista nad sprzedawcą (wymagana do uzupełnienia stawek), bez VAT i odczytanej grupy w nagłówku, opis źródła po prawej na pełną wysokość",
+ "exeSha256": "99515aab9230481531d6214fbcda8a316641146e0cebc248d7f82e858f8644ea",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "8f820b5165a857abe66c93ac6725115c6384bdc8b98587edf34be9af56678191"
+ "apkZipSha256": "e1c5181e8d36d04370e646c8259072ad56183ef04c4d818bd822735533c523c0"
 }
