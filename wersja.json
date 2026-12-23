@@ -1,11 +1,11 @@
 {
- "wersja": "3.3",
+ "wersja": "3.4",
  "data": "2026-12-23",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.3: pola liczby miesięcy zaokrąglone, bez wewnętrznych ramek, mniejsze liczby; wyśrodkowany napis listy Liczba miesięcy/dni",
- "exeSha256": "0ac81f2fb0becadbc19112801f8f46813807742bd16a20dffbcdc9a12fa669d2",
+ "opis": "3.4: liczby w polach odsunięte od boków ramki (jednakowo), węższa kolumna Zużycie w historii",
+ "exeSha256": "796eae714a6b7fdd1875011873455865ca5d25091e3114833887a8b54fe88ac5",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "89379256e6e8d92a2a8ef9e1c367fe6a9927937ddffa64a20d27dcec2c3e67e6"
+ "apkZipSha256": "182efc8af0a5b5278b9e174a41aeee5fdd0e4d9fd1a9b84d140a90c2c04717fd"
 }
