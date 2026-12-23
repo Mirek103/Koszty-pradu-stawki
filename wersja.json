@@ -1,11 +1,11 @@
 {
- "wersja": "3.7",
+ "wersja": "3.8",
  "data": "2026-12-23",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.7: Uzupełnij stawki – próg opłaty mocowej z faktury samego wpisu, wzór z tego samego gospodarstwa i najbliższy w czasie",
- "exeSha256": "6b398b1fce0654bdf74dbc0f4c1e1b69fe03dfd4811c6fbd840c5b099d35f4eb",
+ "opis": "3.8: cenniki 2025 dla TAURON, PGE, Enea i Stoen (dystrybucja, abonament, sprzedaż z ceną maksymalną)",
+ "exeSha256": "e637910df6f2db10871369a8dc3c61e70b0efd2f5366f40fc5d24a0478fda61c",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "4e083e2facebf42c807ea6acc8e8ab458b339d920c43ffcefd8ad426a223559d"
+ "apkZipSha256": "7966394ddd33a1a9558d17126126cd1c5e6551a9ad5415441173dab1b3ab3d6c"
 }
