@@ -1,11 +1,11 @@
 {
- "wersja": "3.0",
- "data": "2026-12-22",
+ "wersja": "3.1",
+ "data": "2026-12-23",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.0: ramki sekcji (4 warianty, przełączane kliknięciem w „Profil:”), poprawny układ po przywróceniu zminimalizowanego okna",
- "exeSha256": "fe3983e31309d84ad7de4fa1fc73ddb6ba49d7de19c6b0236cded5d00b4260c4",
+ "opis": "3.1: zaokrąglone ramki (12 px), przyciski i listy (8 px), pola (4 px); odstęp pod nagłówkiem porównania z magazynem",
+ "exeSha256": "00241611c115161d2ee009dbf65cd6d9418f6199212b9809f82d5252477b7424",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "4d2932f42dd2147f89438af7d4fd115a117035acf9732cdc41047fe13c162cb7"
+ "apkZipSha256": "fba27455d1e5e3da3937715cd3ee6a43768c9477a2a6dcc918c4008bfa6811a9"
 }
