@@ -2,6 +2,6 @@
  "wersja": "3.00",
  "data": "2026-12-23",
  "exe": "https://www.dropbox.com/scl/fi/lqzywzgik39ibif8kmcjs/MojUrlop-Windows.zip?rlkey=39bw2nu8bcvr6k52n6hse6cde&dl=1",
- "exeSha256": "5fcfc120c2c906742025499aa365f6f4cb3a89855cc46c7d564cdc96809f58fe",
- "opis": "Automat: diagnostyka sekretów Dropboxa, usuwanie białych znaków"
+ "exeSha256": "cf8a200f1ccbdcc1e93de2f4409e5483b1c28ad5c2c597f2a5c4dbdc8b33fc74",
+ "opis": "Automat: kontrola pobrania z publicznego linku Dropboxa"
 }
