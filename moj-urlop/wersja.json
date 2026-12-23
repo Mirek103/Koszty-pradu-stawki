@@ -1,7 +1,7 @@
 {
- "wersja": "3.00",
+ "wersja": "3.01",
  "data": "2026-12-23",
  "exe": "https://www.dropbox.com/scl/fi/lqzywzgik39ibif8kmcjs/MojUrlop-Windows.zip?rlkey=39bw2nu8bcvr6k52n6hse6cde&dl=1",
- "exeSha256": "cf8a200f1ccbdcc1e93de2f4409e5483b1c28ad5c2c597f2a5c4dbdc8b33fc74",
- "opis": "Automat: kontrola pobrania z publicznego linku Dropboxa"
+ "exeSha256": "2786eb8c5f3269141ea1d288d8164acb5e101ea0c5d2382f727fe6be9713b935",
+ "opis": "3.01: Aktualizuj przez internet (opcja) i Sprawdź teraz obok"
 }
