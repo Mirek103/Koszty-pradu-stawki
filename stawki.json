@@ -1,6 +1,6 @@
 {
- "wersja": "2026-12-17",
- "opis": "Stawki netto (bez VAT) dla gospodarstw domowych G11, G12, G12W. Ceny energii zawierają akcyzę 5 zł/MWh. Godziny stref w czasie zimowym (liczniki nie przechodzą na czas letni). Stawki historyczne Energa od 1.07.2024 (ceny energii w 2024–2025 z ceną maksymalną 500 zł/MWh).",
+ "wersja": "2026-12-23",
+ "opis": "Stawki netto (bez VAT) dla gospodarstw domowych G11, G12, G12W. Ceny energii zawierają akcyzę 5 zł/MWh. Godziny stref w czasie zimowym (liczniki nie przechodzą na czas letni). Stawki historyczne Energa od 1.07.2024 (ceny energii w 2024–2025 z ceną maksymalną 500 zł/MWh). Od 1.01.2025 także TAURON, PGE, Enea i Stoen (dystrybucja, abonament; sprzedaż – patrz okresy). Okresów nie usuwa się: zmiana stawek = nowy okres.",
  "vat": 23,
  "regiony": [
   {
@@ -1065,7 +1065,9 @@
    "zrodla": [
     "https://www.tauron-dystrybucja.pl/-/media/offer-documents/dystrybucja/aktualna-taryfa/wyciag-z-taryfy-td-sa-na-rok-2026-dla-odbiorcow-grup-g.ashx",
     "https://www.tauron-dystrybucja.pl/-/media/offer-documents/dystrybucja/aktualna-taryfa/stawki-brutto-w-grupach-g-na-rok-2026.ashx",
-    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)"
+    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
+    "Wyciąg z taryfy TAURON Dystrybucja na 2025 r. (decyzje URE z 16.12.2024 i 9.06.2025)",
+    "TAURON Sprzedaż: taryfa od 1.07.2024 do 31.12.2025 (strefa pozaszczytowa 0,5744 zł/kWh brutto) i cena maksymalna 500 zł/MWh do 30.09.2025"
    ],
    "strefy": {
     "G12": [
@@ -1110,6 +1112,35 @@
    },
    "dystrybucja": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.2541
+       ],
+       "stala1f": 7.02,
+       "stala3f": 10.34
+      },
+      "G12": {
+       "zmienna": [
+        0.2899,
+        0.0609
+       ],
+       "stala1f": 7.02,
+       "stala3f": 10.34
+      },
+      "G12W": {
+       "zmienna": [
+        0.3271,
+        0.0518
+       ],
+       "stala1f": 7.02,
+       "stala3f": 10.34
+      }
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-12-31",
      "grupy": {
@@ -1141,6 +1172,16 @@
    ],
    "abonamentOsd": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "stawki": {
+      "1": 4.56,
+      "2": 2.28,
+      "6": 0.76,
+      "12": 0.38
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-09-30",
      "stawki": {
@@ -1152,6 +1193,24 @@
     }
    ],
    "sprzedaz": [
+    {
+     "od": "2025-01-01",
+     "do": "2025-09-30",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.505
+      ],
+      "G12": [
+       0.505,
+       0.467
+      ],
+      "G12W": [
+       0.505,
+       0.467
+      ]
+     }
+    },
     {
      "od": "2026-01-01",
      "do": "2026-12-31",
@@ -1188,7 +1247,9 @@
    "uwagi": "Strefy G12/G12W zależą od pory roku: latem tanio 15–17, zimą 13–15.",
    "zrodla": [
     "Taryfa PGE Dystrybucja 2026 (strefy czasowe, s. 15–16)",
-    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)"
+    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
+    "PGE Dystrybucja: informacja o stawkach brutto od 1.01.2025 (netto = brutto / 1,23); zielonegodziny.pl XII 2025 (składnik zmienny 2025)",
+    "PGE Obrót: zestaw cen dla cennika taryfowego G od 1.01.2025 (do 30.09.2025) i od 1.10.2025 (ceny maksymalne)"
    ],
    "strefy": {
     "G12": [
@@ -1275,6 +1336,35 @@
    },
    "dystrybucja": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.3469
+       ],
+       "stala1f": 5.5,
+       "stala3f": 9.98
+      },
+      "G12": {
+       "zmienna": [
+        0.4015,
+        0.0765
+       ],
+       "stala1f": 8.5,
+       "stala3f": 14.4
+      },
+      "G12W": {
+       "zmienna": [
+        0.4276,
+        0.0845
+       ],
+       "stala1f": 9.15,
+       "stala3f": 14.98
+      }
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-12-31",
      "grupy": {
@@ -1306,6 +1396,15 @@
    ],
    "abonamentOsd": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "stawki": {
+      "1": 4.5,
+      "2": 2.25,
+      "6": 0.75
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-09-30",
      "stawki": {
@@ -1316,6 +1415,42 @@
     }
    ],
    "sprzedaz": [
+    {
+     "od": "2025-01-01",
+     "do": "2025-09-30",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.505
+      ],
+      "G12": [
+       0.505,
+       0.4501
+      ],
+      "G12W": [
+       0.505,
+       0.505
+      ]
+     }
+    },
+    {
+     "od": "2025-10-01",
+     "do": "2025-12-31",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.505
+      ],
+      "G12": [
+       0.505,
+       0.505
+      ],
+      "G12W": [
+       0.505,
+       0.505
+      ]
+     }
+    },
     {
      "od": "2026-01-01",
      "do": "2026-12-31",
@@ -1353,7 +1488,9 @@
    "zrodla": [
     "https://www.m.operator.enea.pl/media/3994/enea-operatorinformacja-stawkach-brutto01022026-31122026pdf.pdf",
     "https://www.m.operator.enea.pl/media/3988/enea-operatorwyciag-z-taryfy01022026-31122026pdf.pdf",
-    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)"
+    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
+    "ENEA Operator: informacja o stawkach brutto 1.01–31.07.2025 i 1.08–31.12.2025 (stawki bez zmian)",
+    "ENEA: zmiana taryfy G od 1.07.2024 do 31.12.2025 oraz taryfa od 1.10.2025 (ceny bez akcyzy, +0,005 zł/kWh akcyzy)"
    ],
    "strefy": {
     "G12": [
@@ -1394,6 +1531,35 @@
    },
    "dystrybucja": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.2456
+       ],
+       "stala1f": 7.25,
+       "stala3f": 10.14
+      },
+      "G12": {
+       "zmienna": [
+        0.2779,
+        0.0913
+       ],
+       "stala1f": 9.34,
+       "stala3f": 14.18
+      },
+      "G12W": {
+       "zmienna": [
+        0.2702,
+        0.0813
+       ],
+       "stala1f": 16.41,
+       "stala3f": 24.54
+      }
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-12-31",
      "grupy": {
@@ -1425,6 +1591,16 @@
    ],
    "abonamentOsd": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "stawki": {
+      "1": 3.84,
+      "2": 1.92,
+      "6": 0.64,
+      "12": 0.32
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-09-30",
      "stawki": {
@@ -1436,6 +1612,42 @@
     }
    ],
    "sprzedaz": [
+    {
+     "od": "2025-01-01",
+     "do": "2025-09-30",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.505
+      ],
+      "G12": [
+       0.505,
+       0.4106
+      ],
+      "G12W": [
+       0.505,
+       0.4221
+      ]
+     }
+    },
+    {
+     "od": "2025-10-01",
+     "do": "2025-12-31",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.505
+      ],
+      "G12": [
+       0.505,
+       0.389
+      ],
+      "G12W": [
+       0.505,
+       0.399
+      ]
+     }
+    },
     {
      "od": "2026-01-01",
      "do": "2026-12-31",
@@ -1473,7 +1685,8 @@
    "zrodla": [
     "Taryfa Stoen Operator 2026 (wersja 25.02.2026)",
     "https://eon.pl/-/media/Eon/Dokumenty/Dla-domu/Taryfa-energii-elektrycznej-EON-Polska-SA-dla-Grup-taryfowych-G--obowizuje-od-dnia-01_01_2026.ashx",
-    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)"
+    "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
+    "Wyciąg z taryfy Stoen Operator obowiązującej od 1.01.2025 (E.ON, wersja z 30.12.2024)"
    ],
    "strefy": {
     "G12": [
@@ -1514,6 +1727,35 @@
    },
    "dystrybucja": [
     {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.2233
+       ],
+       "stala1f": 10.88,
+       "stala3f": 17.59
+      },
+      "G12": {
+       "zmienna": [
+        0.2427,
+        0.0529
+       ],
+       "stala1f": 10.88,
+       "stala3f": 17.59
+      },
+      "G12W": {
+       "zmienna": [
+        0.2451,
+        0.1029
+       ],
+       "stala1f": 10.88,
+       "stala3f": 17.59
+      }
+     }
+    },
+    {
      "od": "2026-01-01",
      "do": "2026-12-31",
      "grupy": {
@@ -1544,6 +1786,15 @@
     }
    ],
    "abonamentOsd": [
+    {
+     "od": "2025-01-01",
+     "do": "2025-12-31",
+     "stawki": {
+      "1": 2.88,
+      "6": 0.48,
+      "12": 0.24
+     }
+    },
     {
      "od": "2026-01-01",
      "do": "2026-09-30",
