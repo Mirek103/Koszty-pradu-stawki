@@ -1,11 +1,11 @@
 {
- "wersja": "3.15",
+ "wersja": "3.16",
  "data": "2026-12-24",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.15: import – kwota opłaty ze zmianą stawki w okresie przyjmowana z faktury, gdy wiersze się zgadzają (np. OZE 0,0035 → 0,0073); dzięki temu faktura na przełomie roku dzieli się na części",
- "exeSha256": "6ba6d343682938ea9aa244be0c618b34361da1f154d1abe5a526bb7ae763a7b9",
+ "opis": "3.16: „Ten rachunek jest już w historii bez zmian” – przy zapisie i ponownym imporcie tego samego rachunku",
+ "exeSha256": "7ec52eb3a204ef259754b5789f23ce7f8b8399029ab837022dcf14cc08a84dd8",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "6345257398fca0c7098adaedd499fc79d65ecd3782f6b32d44d7983768c4761e"
+ "apkZipSha256": "60109770cac3c3c4f0d883196367b426773413076412cb74f0e14a513ba3d5f7"
 }
