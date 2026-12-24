@@ -1,11 +1,11 @@
 {
- "wersja": "3.18",
+ "wersja": "3.19",
  "data": "2026-12-24",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.18: Nowy wpis ręczny, Przelicz (ponownie), liczba miesięcy tylko do odczytu, opis źródła obok nagłówka",
- "exeSha256": "1d22ad9dcfbea940a803b74a0ed14717a5c1a85199ae9806ff15791cc989c54c",
+ "opis": "3.19: opis źródła nad tabelą nagłówka (nie ucięty), w razie potrzeby mniejsza czcionka",
+ "exeSha256": "98879a339a89e4de3a50d00ca9e99668caf89d3ce9cdcb6c6933e781cdc9e330",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "1edc58b767d2aede72c5642a57561b32de1ea0549e79f49d35cc2dcda8a7aa91"
+ "apkZipSha256": "e97010bc23e6db7e45600b5c70aaf121339de6fa86807e6ce80f65e0698ff5fd"
 }
