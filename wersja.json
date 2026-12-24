@@ -1,11 +1,11 @@
 {
- "wersja": "3.13",
+ "wersja": "3.14",
  "data": "2026-12-24",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.13: wiersz okresu – pola i przyciski jednej wysokości w jednej linii; pełne rozłożenie po każdej zmianie rozmiaru okna; zawijanie nagłówka tylko gdy się nie mieści",
- "exeSha256": "7ba0274394edf71ff11af7308ee444289ac92150a6708b871761026b886f5506",
+ "opis": "3.14: wpis historii wczytywany jednym kliknięciem albo strzałkami; kalendarz – jedno kliknięcie/stuknięcie",
+ "exeSha256": "350069bb6b7783f743ee480b5107c680475a5380cf9b78143e81b78c5cfceaf7",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "9196606cd8d790b133a58f6ab61d07cf881e8f02abc789b5fdd71340bd8d2c10"
+ "apkZipSha256": "dca3d5ac763a8a97e3bc0283f89db428efe8247ad91699589e8f4a83f54d5629"
 }
