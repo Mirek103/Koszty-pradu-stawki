@@ -1,5 +1,5 @@
 {
- "wersja": "2026-12-23",
+ "wersja": "2026-12-25",
  "opis": "Stawki netto (bez VAT) dla gospodarstw domowych G11, G12, G12W. Ceny energii zawierają akcyzę 5 zł/MWh. Godziny stref w czasie zimowym (liczniki nie przechodzą na czas letni). Stawki historyczne Energa od 1.07.2024 (ceny energii w 2024–2025 z ceną maksymalną 500 zł/MWh). Od 1.01.2025 także TAURON, PGE, Enea i Stoen (dystrybucja, abonament; sprzedaż – patrz okresy). Okresów nie usuwa się: zmiana stawek = nowy okres.",
  "vat": 23,
  "regiony": [
@@ -1067,7 +1067,8 @@
     "https://www.tauron-dystrybucja.pl/-/media/offer-documents/dystrybucja/aktualna-taryfa/stawki-brutto-w-grupach-g-na-rok-2026.ashx",
     "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
     "Wyciąg z taryfy TAURON Dystrybucja na 2025 r. (decyzje URE z 16.12.2024 i 9.06.2025)",
-    "TAURON Sprzedaż: taryfa od 1.07.2024 do 31.12.2025 (strefa pozaszczytowa 0,5744 zł/kWh brutto) i cena maksymalna 500 zł/MWh do 30.09.2025"
+    "TAURON Sprzedaż: taryfa od 1.07.2024 do 31.12.2025 (strefa pozaszczytowa 0,5744 zł/kWh brutto) i cena maksymalna 500 zł/MWh do 30.09.2025",
+    "URE, komunikat o taryfach na 2027 r. (grudzień 2026): w zatwierdzonej taryfie Tauron Sprzedaż ceny energii i opłaty abonamentowe od 1.01.2027 bez zmian"
    ],
    "strefy": {
     "G12": [
@@ -1228,12 +1229,36 @@
        0.418
       ]
      }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.502
+      ],
+      "G12": [
+       0.548,
+       0.418
+      ],
+      "G12W": [
+       0.627,
+       0.418
+      ]
+     }
     }
    ],
    "abonamentSprzedawcy": [
     {
      "od": "2026-12-02",
      "do": "2026-12-31",
+     "standard": 4.74,
+     "prosument": 7.07
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
      "standard": 4.74,
      "prosument": 7.07
     }
@@ -1249,7 +1274,8 @@
     "Taryfa PGE Dystrybucja 2026 (strefy czasowe, s. 15–16)",
     "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
     "PGE Dystrybucja: informacja o stawkach brutto od 1.01.2025 (netto = brutto / 1,23); zielonegodziny.pl XII 2025 (składnik zmienny 2025)",
-    "PGE Obrót: zestaw cen dla cennika taryfowego G od 1.01.2025 (do 30.09.2025) i od 1.10.2025 (ceny maksymalne)"
+    "PGE Obrót: zestaw cen dla cennika taryfowego G od 1.01.2025 (do 30.09.2025) i od 1.10.2025 (ceny maksymalne)",
+    "URE, komunikat o taryfach na 2027 r. (grudzień 2026): w zatwierdzonej taryfie PGE Obrót ceny energii i opłaty abonamentowe od 1.01.2027 bez zmian"
    ],
    "strefy": {
     "G12": [
@@ -1468,12 +1494,36 @@
        0.4285
       ]
      }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.5032
+      ],
+      "G12": [
+       0.5706,
+       0.3768
+      ],
+      "G12W": [
+       0.5871,
+       0.4285
+      ]
+     }
     }
    ],
    "abonamentSprzedawcy": [
     {
      "od": "2026-12-02",
      "do": "2026-12-31",
+     "standard": 4.59,
+     "prosument": 6.88
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
      "standard": 4.59,
      "prosument": 6.88
     }
@@ -1971,6 +2021,29 @@
    "rodzaj": "stala",
    "podstawa": "cennik sprzedawcy zatwierdzony przez Prezesa URE (Prawo energetyczne, art. 45–47)",
    "opcjonalna": true
+  }
+ ],
+ "zmiany": [
+  {
+   "od": "2027-01-01",
+   "dotyczy": "dystrybucja",
+   "operatorzy": [
+    "energa",
+    "enea",
+    "pge",
+    "tauron",
+    "stoen"
+   ],
+   "tekst": "URE zatwierdził w grudniu 2026 nowe taryfy dystrybucyjne na 2027 r. (w G11 średnio o 2,18% niższe) – program nie ma jeszcze ich stawek, dlatego dla 2027 r. przyjęto stawki z 2026 r"
+  },
+  {
+   "od": "2027-01-01",
+   "dotyczy": "sprzedaz",
+   "operatorzy": [
+    "energa",
+    "enea"
+   ],
+   "tekst": "Taryfa sprzedawcy na 2027 r. nie była jeszcze zatwierdzona przez URE (postępowanie w toku w grudniu 2026) – stawki sprzedaży na 2027 r. nie są znane"
   }
  ]
 }
