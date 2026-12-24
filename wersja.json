@@ -1,11 +1,11 @@
 {
- "wersja": "3.16",
+ "wersja": "3.17",
  "data": "2026-12-24",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.16: „Ten rachunek jest już w historii bez zmian” – przy zapisie i ponownym imporcie tego samego rachunku",
- "exeSha256": "7ec52eb3a204ef259754b5789f23ce7f8b8399029ab837022dcf14cc08a84dd8",
+ "opis": "3.17: historia – bez środkowania; strzałki przesuwają listę o jeden wiersz dopiero na brzegu widocznego fragmentu",
+ "exeSha256": "1dda7dc987d2f4d7ef0f5443fe2ca32ae3a853bb288846c7f2c5781e3e1ebd6e",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "60109770cac3c3c4f0d883196367b426773413076412cb74f0e14a513ba3d5f7"
+ "apkZipSha256": "800fb5b287d69e36867ab85916138038aac63e3ebbfb2a63830b3ea78f8b0ca7"
 }
