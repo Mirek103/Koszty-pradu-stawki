@@ -1,11 +1,11 @@
 {
- "wersja": "3.12",
+ "wersja": "3.13",
  "data": "2026-12-24",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.12: osobna skala dla każdego monitora – po przeniesieniu okna na monitor o innej skali okno budowane od nowa (ostro, bez rozciągania)",
- "exeSha256": "2835cf0330555f36a954374b13df92af55fd8978ec06d2d261298a057efe17fb",
+ "opis": "3.13: wiersz okresu – pola i przyciski jednej wysokości w jednej linii; pełne rozłożenie po każdej zmianie rozmiaru okna; zawijanie nagłówka tylko gdy się nie mieści",
+ "exeSha256": "7ba0274394edf71ff11af7308ee444289ac92150a6708b871761026b886f5506",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "0997ee7353a5e7cff8472f458d9844781869297e441018cc0a732887d83f4fe1"
+ "apkZipSha256": "9196606cd8d790b133a58f6ab61d07cf881e8f02abc789b5fdd71340bd8d2c10"
 }
