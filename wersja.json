@@ -1,11 +1,11 @@
 {
- "wersja": "3.21",
+ "wersja": "3.22",
  "data": "2026-12-24",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.21: najbliższy znany cennik (orientacyjnie) dla okresów bez cennika, ważność cennika w opisie, taryfy 2027 PGE/Tauron, pobieranie nowej wersji od razu",
- "exeSha256": "3e02801caa8ecb6e3c94411563f89b85fa4e9be1aaac7f06cf612a9542982873",
+ "opis": "3.22: Zapisz aktywne tylko przy rzeczywistych zmianach w bazie (przełączanie rachunków/profili się nie liczy)",
+ "exeSha256": "35ab7ea485766be4b14b04a2ce6e0caec0e69d2c5ffa7e3fd0a0d18550cdaee2",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "84fe37987b2378cb503890e8b100f0245a2256af509e26d730f2a506292134cb"
+ "apkZipSha256": "8f2f483749d4056929cc675a19f0f9786dc121a1c16221016ace9b5ee4e6302c"
 }
