@@ -823,6 +823,31 @@
      "zl": 24.05
     }
    ]
+  },
+  {
+   "od": "2027-01-01",
+   "do": "2027-12-31",
+   "jakosciowa": 0.0358,
+   "oze": 0.0064,
+   "kogeneracyjna": 0.00341,
+   "mocowa": [
+    {
+     "doKwh": 500,
+     "zl": 4.29
+    },
+    {
+     "doKwh": 1200,
+     "zl": 10.31
+    },
+    {
+     "doKwh": 2800,
+     "zl": 17.18
+    },
+    {
+     "doKwh": 0,
+     "zl": 24.05
+    }
+   ]
   }
  ],
  "operatorzy": [
@@ -838,7 +863,9 @@
     "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
     "Energa Obrót: Szczególne zasady rozliczeń energii elektrycznej od 1.07.2024 do 30.09.2025 oraz od 1.10 do 31.12.2025 (cena maksymalna 500 zł/MWh; strefa nocna wg taryfy)",
     "Wyciąg z taryfy Energa-Operator na 2025 r. (energa.pl, decyzja URE DRE.WPR.4211.12.8.2024.JSz); zmiana od 1.07.2025 dotyczy nowych grup (G11f), stawki G11/G12/G12w bez zmian",
-    "Taryfa Energa-Operator na 2024 r. (decyzja URE z 14.12.2023) – stawki od 1.07.2024 (wcześniej obowiązywały ceny zamrożone z limitami zużycia, nieujęte w cenniku)"
+    "Taryfa Energa-Operator na 2024 r. (decyzja URE z 14.12.2023) – stawki od 1.07.2024 (wcześniej obowiązywały ceny zamrożone z limitami zużycia, nieujęte w cenniku)",
+    "Taryfa Energa-Operator na 2027 r. (decyzja URE DRE.WPR.4211.3.2026.JSz z 17.12.2026, Biuletyn Branżowy URE nr 222/2026, pkt 8.1): https://bip.ure.gov.pl/download/3/21394/ENERGAOperator.pdf",
+    "Taryfa ENERGA-Obrót na 2027 r. (decyzja URE z 21.12.2026, Biuletyn nr 236/2026, pkt 5.1–5.2: G11 0,4968; G12 0,5789/0,3753; G12w 0,6057/0,3940 zł/kWh bez akcyzy; abonament 5,32 / prosument 7,98 zł/mies.) – bez zmian względem 2026: https://bip.ure.gov.pl/download/3/21413/Energa-Obrot.pdf"
    ],
    "strefy": {
     "G12": [
@@ -968,6 +995,35 @@
        "stala3f": 20.17
       }
      }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.3422
+       ],
+       "stala1f": 8.53,
+       "stala3f": 12.47
+      },
+      "G12": {
+       "zmienna": [
+        0.3775,
+        0.0812
+       ],
+       "stala1f": 15.05,
+       "stala3f": 20.87
+      },
+      "G12W": {
+       "zmienna": [
+        0.3944,
+        0.0836
+       ],
+       "stala1f": 15.05,
+       "stala3f": 20.87
+      }
+     }
     }
    ],
    "abonamentOsd": [
@@ -1046,12 +1102,36 @@
        0.399
       ]
      }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "handlowa": 0,
+     "ceny": {
+      "G11": [
+       0.5018
+      ],
+      "G12": [
+       0.5839,
+       0.3803
+      ],
+      "G12W": [
+       0.6107,
+       0.399
+      ]
+     }
     }
    ],
    "abonamentSprzedawcy": [
     {
      "od": "2026-12-02",
      "do": "2026-12-31",
+     "standard": 5.32,
+     "prosument": 7.98
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
      "standard": 5.32,
      "prosument": 7.98
     }
@@ -1068,7 +1148,8 @@
     "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
     "Wyciąg z taryfy TAURON Dystrybucja na 2025 r. (decyzje URE z 16.12.2024 i 9.06.2025)",
     "TAURON Sprzedaż: taryfa od 1.07.2024 do 31.12.2025 (strefa pozaszczytowa 0,5744 zł/kWh brutto) i cena maksymalna 500 zł/MWh do 30.09.2025",
-    "URE, komunikat o taryfach na 2027 r. (grudzień 2026): w zatwierdzonej taryfie Tauron Sprzedaż ceny energii i opłaty abonamentowe od 1.01.2027 bez zmian"
+    "URE, komunikat o taryfach na 2027 r. (grudzień 2026): w zatwierdzonej taryfie Tauron Sprzedaż ceny energii i opłaty abonamentowe od 1.01.2027 bez zmian",
+    "Taryfa TAURON Dystrybucja na 2027 r. (decyzja URE DRE.WRE.4211.30.2026.ASa1 z 17.12.2026, Biuletyn nr 225/2026, pkt 7.1; liczby wg zestawienia ensynio.pl/managerplus.pl – PDF w BIP to skan)"
    ],
    "strefy": {
     "G12": [
@@ -1167,6 +1248,35 @@
        ],
        "stala1f": 7.38,
        "stala3f": 10.86
+      }
+     }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.236
+       ],
+       "stala1f": 8.98,
+       "stala3f": 13.2
+      },
+      "G12": {
+       "zmienna": [
+        0.2758,
+        0.0524
+       ],
+       "stala1f": 8.98,
+       "stala3f": 13.2
+      },
+      "G12W": {
+       "zmienna": [
+        0.3217,
+        0.0491
+       ],
+       "stala1f": 8.98,
+       "stala3f": 13.2
       }
      }
     }
@@ -1275,7 +1385,8 @@
     "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
     "PGE Dystrybucja: informacja o stawkach brutto od 1.01.2025 (netto = brutto / 1,23); zielonegodziny.pl XII 2025 (składnik zmienny 2025)",
     "PGE Obrót: zestaw cen dla cennika taryfowego G od 1.01.2025 (do 30.09.2025) i od 1.10.2025 (ceny maksymalne)",
-    "URE, komunikat o taryfach na 2027 r. (grudzień 2026): w zatwierdzonej taryfie PGE Obrót ceny energii i opłaty abonamentowe od 1.01.2027 bez zmian"
+    "URE, komunikat o taryfach na 2027 r. (grudzień 2026): w zatwierdzonej taryfie PGE Obrót ceny energii i opłaty abonamentowe od 1.01.2027 bez zmian",
+    "Taryfa PGE Dystrybucja na 2027 r. (decyzja URE DRE.WRE.4211.32.2026.JTr z 17.12.2026, Biuletyn nr 226/2026; liczby wg zestawienia fotowoltaikaonline.pl – PDF w BIP to skan)"
    ],
    "strefy": {
     "G12": [
@@ -1418,6 +1529,35 @@
        "stala3f": 14.98
       }
      }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.3375
+       ],
+       "stala1f": 6.21,
+       "stala3f": 11.26
+      },
+      "G12": {
+       "zmienna": [
+        0.3905,
+        0.0744
+       ],
+       "stala1f": 9.59,
+       "stala3f": 16.25
+      },
+      "G12W": {
+       "zmienna": [
+        0.416,
+        0.0822
+       ],
+       "stala1f": 10.32,
+       "stala3f": 16.9
+      }
+     }
     }
    ],
    "abonamentOsd": [
@@ -1540,7 +1680,8 @@
     "https://www.m.operator.enea.pl/media/3988/enea-operatorwyciag-z-taryfy01022026-31122026pdf.pdf",
     "https://ceny.energii.pl (zestawienie taryf 2026, stan na 20.10.2026; netto = brutto / 1,23)",
     "ENEA Operator: informacja o stawkach brutto 1.01–31.07.2025 i 1.08–31.12.2025 (stawki bez zmian)",
-    "ENEA: zmiana taryfy G od 1.07.2024 do 31.12.2025 oraz taryfa od 1.10.2025 (ceny bez akcyzy, +0,005 zł/kWh akcyzy)"
+    "ENEA: zmiana taryfy G od 1.07.2024 do 31.12.2025 oraz taryfa od 1.10.2025 (ceny bez akcyzy, +0,005 zł/kWh akcyzy)",
+    "Taryfa ENEA Operator na 2027 r. (decyzja URE z 17.12.2026, Biuletyn nr 223/2026, pkt 7.2): https://bip.ure.gov.pl/download/3/21395/EneaOperator.pdf"
    ],
    "strefy": {
     "G12": [
@@ -1635,6 +1776,35 @@
        ],
        "stala1f": 16.85,
        "stala3f": 26.23
+      }
+     }
+    },
+    {
+     "od": "2027-01-01",
+     "do": "2027-12-31",
+     "grupy": {
+      "G11": {
+       "zmienna": [
+        0.2406
+       ],
+       "stala1f": 9.06,
+       "stala3f": 11.96
+      },
+      "G12": {
+       "zmienna": [
+        0.2723,
+        0.0895
+       ],
+       "stala1f": 11.16,
+       "stala3f": 16.03
+      },
+      "G12W": {
+       "zmienna": [
+        0.2647,
+        0.0797
+       ],
+       "stala1f": 18.28,
+       "stala3f": 27.48
       }
      }
     }
@@ -2028,22 +2198,17 @@
    "od": "2027-01-01",
    "dotyczy": "dystrybucja",
    "operatorzy": [
-    "energa",
-    "enea",
-    "pge",
-    "tauron",
     "stoen"
    ],
-   "tekst": "URE zatwierdził w grudniu 2026 nowe taryfy dystrybucyjne na 2027 r. (w G11 średnio o 2,18% niższe) – program nie ma jeszcze ich stawek, dlatego dla 2027 r. przyjęto stawki z 2026 r"
+   "tekst": "URE zatwierdził taryfę Stoen Operator na 2027 r. (17.12.2026), ale jej stawek nie udało się jeszcze odczytać – dla 2027 r. przyjęto stawki z 2026 r."
   },
   {
    "od": "2027-01-01",
    "dotyczy": "sprzedaz",
    "operatorzy": [
-    "energa",
     "enea"
    ],
-   "tekst": "Taryfa sprzedawcy na 2027 r. nie była jeszcze zatwierdzona przez URE (postępowanie w toku w grudniu 2026) – stawki sprzedaży na 2027 r. nie są znane"
+   "tekst": "Taryfa Enea na 2027 r. nie była jeszcze zatwierdzona przez URE (w grudniu 2026) – do jej zatwierdzenia obowiązują stawki z 2026 r."
   }
  ]
 }
