@@ -4,8 +4,8 @@
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "Weryfikacja cennika drugim źródłem (stawki operatorów) – skrypt i workflow",
- "exeSha256": "ead2a68f4c88faa23712f1a5812eefae380ff04ab1434a468d1eca43225da5e5",
+ "opis": "Weryfikacja: tabele z grupami w wierszach, wyrównanie komórek HTML, rok dokumentu",
+ "exeSha256": "ef30f07604627e1d2ba49e8b64a3c9f3972bd794f7245cb21f0d80a605292e15",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "710b9c08761c754aa2598ec456755c3e9448d4232dead08f0e1b4510ed70aa46"
+ "apkZipSha256": "fb94b2682e36a74c4bbe4609ce971bfacd177816543f3d186d8221be4e1e8f58"
 }
