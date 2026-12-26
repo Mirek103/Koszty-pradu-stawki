@@ -1,11 +1,11 @@
 {
- "wersja": "3.24",
+ "wersja": "3.25",
  "data": "2026-12-26",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "Weryfikacja: tabele Energa/Enea, data obowiązywania dokumentu, niepewny odczyt, kolejka uruchomień",
- "exeSha256": "243baf51c5c52dc183dafa90e0f1da34b15bd519ee3c200de4661e4bf022539b",
+ "opis": "3.25: zasada pewności stawek 2 z 3 źródeł (cennik, dokument operatora/sprzedawcy, faktura), alarmy niezgodności, potwierdzenia z weryfikacji",
+ "exeSha256": "3d72cabafaef70749342035351895c388df6b83ede0caec0fc4864c619ddb760",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "1904e429d5065528b6257aa445b83f839c51b6dc2a87f28b77113ee43ac8fec7"
+ "apkZipSha256": "e08bf7c6668f7d8105441f762e70b3c871154aa69b215fe42d6bc7a0c1a9ec81"
 }
