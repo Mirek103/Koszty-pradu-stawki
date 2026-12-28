@@ -1,11 +1,11 @@
 {
- "wersja": "3.31",
+ "wersja": "3.32",
  "data": "2026-12-28",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.31: opis źródła zawsze w wierszu z „Kopia bazy…” (mniejsza czcionka albo skrót z podpowiedzią)",
- "exeSha256": "449592f9829f6a4e2ba9e8c7f48779ef4ee772a4d11b809077001baff891fed1",
+ "opis": "3.32: znaczniki zaznaczonych rachunków pojawiają się od razu przy Shift/Ctrl",
+ "exeSha256": "439b8ca4e6877485806eb2e02cb93dacbe321a86adb19ac23e0e029f6063ab0c",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "84ef53574948bdc1cc14098c80c567152e74d7428dfeb296c04c1d827b9f0d3b"
+ "apkZipSha256": "af65d55d10fc1a6844ae146baab2fa803e281369e6e7fca04ee81396a0c9fed2"
 }
