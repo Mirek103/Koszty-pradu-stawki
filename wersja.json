@@ -1,11 +1,11 @@
 {
- "wersja": "3.29",
+ "wersja": "3.30",
  "data": "2026-12-28",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.29: ceny 1 kWh przy kilku rachunkach zależą tylko od stawek zmiennych",
- "exeSha256": "a440a336ff33d0b03d2a5279d64117e48b09df43e39580daffdc79bb8ebafb9f",
+ "opis": "3.30: znacznik zaznaczonych rachunków w historii – biały trójkąt na ciemnym pasku (wariant F)",
+ "exeSha256": "48d37c9a7fb227e9e72d194590fa0180c5d01c115b57043373a1348b1d072078",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "0b5c5446558807508ba753328971e9a7b6e1e6263e229b9ed71fc6220c860eb0"
+ "apkZipSha256": "5bbc57f89c4a3cc88384d26c3214e91cf77c5ffd2676f1791c4b7e5571be44c1"
 }
