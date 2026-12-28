@@ -1,11 +1,11 @@
 {
- "wersja": "3.33",
+ "wersja": "3.34",
  "data": "2026-12-28",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.33: natychmiastowe przełączenie wpisu w historii (wczytanie przy kliknięciu, rozkład tylko przy zmianie układu)",
- "exeSha256": "ee88f02fc17a7171665dcd8bd124dbd96732edd22ecb864fdef778ffb3c5b091",
+ "opis": "3.34: kolumna historii „Koszty stałe / mies.” – miesięczne koszty stałe",
+ "exeSha256": "bc0e24e2025011e2332f7e39763ba7ecdfed8f94491afb8040cd6bcee73a62bd",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "64d60435aefac20598bc22a8fdcf1721b276d67dc4e781feb16a85f934c1af5c"
+ "apkZipSha256": "c103da0ba3c34b39d27158bef8b683b18f8f09a407dcef163d4aa8925645d679"
 }
