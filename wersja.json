@@ -1,11 +1,11 @@
 {
- "wersja": "3.28",
+ "wersja": "3.29",
  "data": "2026-12-28",
  "exe": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=1",
  "apk": "https://www.dropbox.com/scl/fi/sm85r354otrkapz6cn0pl/KosztyPradu.apk?rlkey=918b4qfmt61arspl5710zg7et&dl=1",
  "strona": "https://www.dropbox.com/scl/fi/3cnbapaukxp7tcqt3abc3/KosztyPradu-Windows.zip?rlkey=12wkwdcw43div9doo0iimckqx&dl=0",
- "opis": "3.28: zaznaczanie wielu rachunków (Ctrl/Shift; Android – przytrzymanie) z sumami, ceny 1 kWh tylko przy niezmienionych stawkach; jedna grupa taryfowa w profilu",
- "exeSha256": "c645ae79c04fb0b75a83606d54f6acfdd052f02b63e9ee373766b8dc66d8f629",
+ "opis": "3.29: ceny 1 kWh przy kilku rachunkach zależą tylko od stawek zmiennych",
+ "exeSha256": "a440a336ff33d0b03d2a5279d64117e48b09df43e39580daffdc79bb8ebafb9f",
  "apkZip": "https://www.dropbox.com/scl/fi/plm4k3mpvr07qq02px558/KosztyPradu-Android.zip?rlkey=sevo0ohhicg9coi7f35mnm42u&dl=1",
- "apkZipSha256": "93d6e1baf6520436bd1907bd3073c123f4965974549544dcbf3dbf4c743d2680"
+ "apkZipSha256": "0b5c5446558807508ba753328971e9a7b6e1e6263e229b9ed71fc6220c860eb0"
 }
